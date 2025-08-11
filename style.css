@@ -1,0 +1,81 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(120deg, #89f7fe 0%, #66a6ff 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+#gameContainer {
+    background: #fff;
+    padding: 32px 24px;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+    text-align: center;
+}
+
+#cellContainer {
+    display: grid;
+    grid-template-columns: repeat(3, 80px);
+    grid-gap: 8px;
+    margin: 24px 0;
+}
+
+.cell {
+    width: 80px;
+    height: 80px;
+    background: #e3e9f3;
+    border-radius: 8px;
+    font-size: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.cell:hover {
+    background: #cfd8e3;
+}
+
+#statusText {
+    margin: 16px 0;
+    font-size: 1.4rem;
+    color: #333;
+}
+
+#restartBtn {
+    padding: 10px 24px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 6px;
+    background: #4f8cff;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#restartBtn:hover {
+    background: #2563eb;
+}
+
+#restartBtn:active {
+    background: #1742a0;
+    transform: scale(0.97);
+}
+
+@media (max-width: 500px) {
+    #cellContainer {
+        grid-template-columns: repeat(3, 60px);
+    }
+    .cell {
+        width: 60px;
+        height: 60px;
+        font-size: 2rem;
+    }
+    #gameContainer {
+        padding: 16px 4px;
+    }
+}
